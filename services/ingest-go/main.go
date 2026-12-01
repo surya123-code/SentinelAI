@@ -1,6 +1,7 @@
 package main
 
 import (
+	"fmt"
 	"net/http"
 	"time"
 
@@ -66,6 +67,7 @@ func newRouter() *gin.Engine {
 }
 func main() {
 	router := newRouter()
+	fmt.Println("the server is rinning")
 
 	err := router.Run(":8080")
 	if err != nil {
